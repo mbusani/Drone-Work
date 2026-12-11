@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "drone",
+  "project_id": "94e195da-21de-4643-8eb5-953d59420b66"
+}
