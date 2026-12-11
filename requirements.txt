@@ -1,0 +1,6 @@
+# Python 3.10+
+# The worked example (docs/profile.py) uses only the standard library.
+# These packages are needed to run the notebooks in Notebooks/.
+
+matplotlib>=3.8
+jupyterlab>=4.0

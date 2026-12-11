@@ -1,0 +1,358 @@
+/* Coastal Fieldnotes — shared stylesheet */
+
+:root {
+  color-scheme: light;
+  --ink: #102c36;
+  --muted: #48646b;
+  --rule: #c3d1ce;
+  --sea: #0c494d;
+  --paper: #f9fbf7;
+  --lime: #d0ed85;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.04rem/1.58 "Segoe UI", Arial, sans-serif;
+}
+
+a {
+  color: #145f61;
+  text-underline-offset: 0.24em;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+a:focus-visible,
+summary:focus-visible {
+  outline: 3px solid #a56716;
+  outline-offset: 4px;
+}
+
+code {
+  font: 0.92em Consolas, "Courier New", monospace;
+  background: #e8f1eb;
+  padding: 0.1em 0.35em;
+  border-radius: 3px;
+}
+
+.wrap {
+  width: min(1180px, 90%);
+  margin: auto;
+}
+
+/* Header and footer */
+
+.mast {
+  border-bottom: 1px solid var(--rule);
+}
+
+.mast .wrap,
+footer .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding: 1.15rem 0;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.mark {
+  display: inline-block;
+  width: 27px;
+  height: 26px;
+  border-radius: 2px;
+  background: repeating-linear-gradient(155deg, #164a4a 0 3px, transparent 3px 7px);
+}
+
+nav {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: var(--ink);
+  font-size: 0.95rem;
+}
+
+footer {
+  background: #e8f1eb;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+footer nav {
+  gap: 1rem;
+}
+
+.skip {
+  position: absolute;
+  left: -999px;
+}
+
+.skip:focus {
+  left: 1rem;
+  background: white;
+  z-index: 5;
+}
+
+/* Typography */
+
+h1,
+h2,
+h3,
+p,
+figure {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Georgia, serif;
+  font-weight: 400;
+}
+
+h1 {
+  font-size: clamp(3rem, 6.4vw, 6rem);
+  line-height: 0.99;
+  letter-spacing: -0.055em;
+  margin: 0.8rem 0 1.35rem;
+}
+
+h2 {
+  font-size: clamp(2.1rem, 4vw, 3.35rem);
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+
+h3 {
+  font-size: 1.65rem;
+  line-height: 1.18;
+}
+
+.eyebrow,
+.meta,
+.tag {
+  font: 600 0.84rem/1.6 Consolas, "Courier New", monospace;
+  letter-spacing: 0.065em;
+}
+
+.eyebrow,
+.tag {
+  text-transform: uppercase;
+  color: #345f60;
+}
+
+.lead {
+  max-width: 54ch;
+  font-size: 1.13rem;
+  color: var(--muted);
+}
+
+.button {
+  display: inline-block;
+  background: var(--sea);
+  color: white;
+  border-radius: 3px;
+  padding: 0.68rem 1.05rem;
+  text-decoration: none;
+  font-weight: 650;
+  margin-top: 1.4rem;
+}
+
+.button:hover {
+  background: #073438;
+}
+
+/* Home page */
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  gap: 6%;
+  align-items: center;
+  padding: clamp(3rem, 7vw, 6rem) 0;
+}
+
+.section {
+  padding: 3.25rem 0;
+  border-top: 1px solid var(--rule);
+}
+
+.intro {
+  max-width: 70ch;
+  color: var(--muted);
+  margin: 0.8rem 0 1.6rem;
+}
+
+.entries {
+  border-top: 1px solid var(--rule);
+}
+
+.entry {
+  padding: 1.28rem 0;
+  border-bottom: 1px solid var(--rule);
+  display: grid;
+  grid-template-columns: 12rem 1fr;
+  gap: 2rem;
+}
+
+.entry h3 a {
+  color: var(--ink);
+}
+
+.entry p {
+  color: var(--muted);
+  max-width: 70ch;
+  margin-top: 0.45rem;
+}
+
+.tag {
+  align-self: start;
+}
+
+/* Chart card */
+
+.chart {
+  background: #103a40;
+  color: #e9f6ee;
+  border-radius: 5px;
+  padding: clamp(1rem, 3vw, 2rem);
+  box-shadow: 0 12px 30px #143e3e15;
+}
+
+.chart .meta {
+  color: var(--lime);
+}
+
+.chart strong {
+  font: 400 1.48rem Georgia, serif;
+  display: block;
+}
+
+.chart svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 1rem 0;
+}
+
+.chart figcaption {
+  font-size: 0.84rem;
+  color: #d2e3dc;
+  line-height: 1.45;
+}
+
+/* Article pages */
+
+.prose {
+  max-width: 800px;
+  padding: 3.6rem 0;
+}
+
+.prose h1 {
+  font-size: clamp(2.7rem, 6vw, 4.3rem);
+  max-width: 16ch;
+}
+
+.prose h2 {
+  font-size: 1.9rem;
+  margin: 2rem 0 0.5rem;
+}
+
+.prose p,
+.prose li {
+  max-width: 72ch;
+  margin-bottom: 0.65rem;
+}
+
+.prose .chart {
+  max-width: 660px;
+  margin: 2rem 0;
+}
+
+.prose table {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 560px;
+}
+
+.prose td,
+.prose th {
+  padding: 0.5rem;
+  text-align: left;
+  border-bottom: 1px solid var(--rule);
+}
+
+.resources {
+  display: flex;
+  gap: 1.4rem;
+  flex-wrap: wrap;
+}
+
+/* Responsive and motion */
+
+@media (max-width: 800px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .hero h1 {
+    max-width: 13ch;
+  }
+
+  .entry {
+    grid-template-columns: 1fr;
+    gap: 0.3rem;
+  }
+
+  nav {
+    gap: 0.8rem;
+  }
+
+  .prose {
+    padding: 2rem 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@media print {
+  .mast nav,
+  .skip,
+  footer {
+    display: none;
+  }
+
+  .chart {
+    box-shadow: none;
+  }
+}
