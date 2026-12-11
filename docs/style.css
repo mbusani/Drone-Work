@@ -72,10 +72,26 @@ code { font: 0.9em Consolas, "Courier New", monospace; background: var(--panel);
 .facts { display: grid; grid-template-columns: max-content 1fr; gap: 10px 20px; border-top: 3px solid var(--flag); padding-top: 18px; font-size: 16px; }
 .facts dt { color: var(--sea-muted); }
 .facts dd { font-weight: 700; }
+/* Video hero */
+.video-hero { position: relative; isolation: isolate; overflow: hidden; min-height: 100svh; display: flex; flex-direction: column; padding-bottom: clamp(20px, 3vw, 32px); background: #06283a; }
+.video-hero > .inner { display: flex; flex-direction: column; flex: 1; width: 100%; }
+.video-hero .intro-grid { margin-top: auto; }
+.video-hero h1, .video-hero .lead, .video-hero .facts { text-shadow: 0 1px 12px rgb(3 25 36 / 0.55); }
+.video-hero .lead, .video-hero .facts dt { color: #d6e8f0; }
+.bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+.shade { position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgb(6 40 58 / 0.6) 0%, rgb(6 40 58 / 0.15) 30%, rgb(6 40 58 / 0.55) 62%, rgb(6 40 58 / 0.92) 100%), linear-gradient(90deg, rgb(6 40 58 / 0.45), transparent 70%); }
+.hero-foot { display: flex; justify-content: space-between; align-items: center; gap: 12px 24px; flex-wrap: wrap; margin-top: clamp(28px, 4vw, 48px); padding-top: 14px; border-top: 1px solid rgb(255 255 255 / 0.25); font-size: 14px; color: #d6e8f0; }
+.vbtn { font: 600 14px "Archivo", system-ui, sans-serif; color: var(--sea-ink); background: rgb(6 40 58 / 0.5); border: 1px solid rgb(255 255 255 / 0.6); border-radius: 4px; padding: 10px 14px; min-height: 44px; cursor: pointer; }
+.vbtn:hover { background: rgb(6 40 58 / 0.8); }
+
+/* Cross-section band */
+.xsec { padding-bottom: 0; }
+.xsec .head { margin-bottom: 0; }
+.sea .head p { color: var(--sea-muted); }
 .fig { position: relative; min-height: 340px; }
 .fig > svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
-.hero .fig { height: clamp(320px, 36vw, 460px); margin-top: clamp(24px, 4vw, 48px); margin-inline: calc(-1 * max(5vw, 16px)); }
-.hero svg text { font: 600 14px "Archivo", system-ui, sans-serif; paint-order: stroke; stroke-width: 4px; stroke-linejoin: round; }
+.xsec .fig { height: clamp(320px, 36vw, 460px); margin-top: clamp(8px, 2vw, 24px); margin-inline: calc(-1 * max(5vw, 16px)); }
+.xsec svg text { font: 600 14px "Archivo", system-ui, sans-serif; paint-order: stroke; stroke-width: 4px; stroke-linejoin: round; }
 .figcap { background: var(--sand); color: var(--sand-ink); font-size: 14px; padding-block: 12px; }
 .figcap .inner { display: flex; justify-content: space-between; gap: 8px 24px; flex-wrap: wrap; }
 

@@ -18,7 +18,12 @@
   <body>
     <a class="skip" href="#main">Skip to content</a>
 
-    <header class="band sea hero">
+    <header class="band sea hero video-hero">
+      <video class="bg" id="bgvideo" autoplay muted loop playsinline preload="metadata" poster="media/waves-poster.jpg" aria-hidden="true">
+        <source src="media/waves-1080.mp4" type="video/mp4" media="(min-width: 1200px)">
+        <source src="media/waves-720.mp4" type="video/mp4">
+      </video>
+      <div class="shade" aria-hidden="true"></div>
       <div class="inner">
         <div class="top">
           <a class="brand" href="./"><span class="peg" aria-hidden="true"></span>Mark Busani</a>
@@ -47,10 +52,21 @@
             <dt>Based in</dt><dd>Western Australia</dd>
           </dl>
         </div>
-      </div>
 
-      <figure class="fig" id="xsec" role="img" aria-label="Cross-section of Narrabeen beach profile PF4 on 27 April 1976. Elevation falls from 9.52 metres AHD at 0 metres to 1.56 metres AHD at 40 metres, a drop of 7.96 metres. A drone is drawn above the profile."></figure>
+        <div class="hero-foot">
+          <span>Video: <a href="https://www.pexels.com/video/top-view-of-breaking-waves-on-the-beach-10540776/">Arnis Rascal on Pexels</a>. Stock footage, not flown by me.</span>
+          <button class="vbtn" id="vbtn" type="button" aria-pressed="false">Pause video</button>
+        </div>
+      </div>
     </header>
+
+    <section class="band sea xsec" aria-labelledby="xsec-h">
+      <div class="inner head">
+        <h2 id="xsec-h">One beach, measured</h2>
+        <p>Five survey stations across Narrabeen in New South Wales, drawn from the published data. This is the first case study in the portfolio.</p>
+      </div>
+      <figure class="fig" id="xsec" role="img" aria-label="Cross-section of Narrabeen beach profile PF4 on 27 April 1976. Elevation falls from 9.52 metres AHD at 0 metres to 1.56 metres AHD at 40 metres, a drop of 7.96 metres. A drone is drawn above the profile."></figure>
+    </section>
 
     <div class="figcap band" style="padding-block:12px">
       <div class="inner">
@@ -221,6 +237,21 @@
     </footer>
 
     <script>
+    {
+      // Background video: pause button, and no motion for people who ask for less
+      const video = document.getElementById("bgvideo");
+      const vbtn = document.getElementById("vbtn");
+      const setPlaying = playing => {
+        if (playing) video.play().catch(() => {}); else video.pause();
+        vbtn.textContent = playing ? "Pause video" : "Play video";
+        vbtn.setAttribute("aria-pressed", String(!playing));
+      };
+      vbtn.addEventListener("click", () => setPlaying(video.paused));
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        video.removeAttribute("autoplay");
+        setPlaying(false);
+      }
+    }
     {
       const fig = document.getElementById("xsec");
       const DATA = [[0, 9.52], [10, 7.12], [20, 5.88], [30, 3.88], [40, 1.56]];

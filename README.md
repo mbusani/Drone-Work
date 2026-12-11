@@ -62,7 +62,10 @@ Source: Turner et al. (2017), Narrabeen–Collaroy beach survey dataset, Dryad, 
 
 ## Website
 
-The site is plain HTML and CSS, with no build step. The home page draws its beach cross-section from the PF4 data with a short script, and the type is Archivo from Google Fonts. To preview it locally:
+The site is plain HTML and CSS, with no build step. The home page draws its beach cross-section from the PF4 data with a short script, and the type is Archivo from Google Fonts. 
+The homepage background video (`docs/media/waves-*.mp4`) is free stock footage by [Arnis Rascal on Pexels](https://www.pexels.com/video/top-view-of-breaking-waves-on-the-beach-10540776/), credited on the page. It's a placeholder: swap in your own Mavic footage by replacing those files and `waves-poster.jpg`, then delete the credit line in `docs/index.html`. Keep each file under about 10 MB so the page loads quickly.
+
+To preview it locally:
 
 ```bash
 python -m http.server --directory docs 8000
