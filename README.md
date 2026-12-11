@@ -2,9 +2,9 @@
 
 Coastal drone mapping, photogrammetry and spatial data analysis using Python.
 
-This repository holds the source for **Coastal Fieldnotes**, a field journal on drone mapping, beach profiles and how much confidence to place in a measurement. It also holds the data and notebooks behind it.
+This repository holds my work portfolio as a licensed remote pilot and insights analyst. It covers drone mapping, photogrammetry and reproducible coastal analysis, with the data and notebooks behind each project.
 
-**Website:** <https://mbusani.github.io/Drone-Work/>
+**Portfolio website:** <https://mbusani.github.io/Drone-Work/>
 
 ![Narrabeen beach elevation profile, PF4, 27 April 1976](Images/beach_profile.png)
 
@@ -12,16 +12,16 @@ This repository holds the source for **Coastal Fieldnotes**, a field journal on 
 
 | Path | What it holds |
 | --- | --- |
-| [`docs/`](docs/) | The Coastal Fieldnotes website (static HTML and CSS, served by GitHub Pages) |
+| [`docs/`](docs/) | The portfolio website (static HTML and CSS, served by GitHub Pages) |
 | [`Data/profile.csv`](Data/profile.csv) | Five survey observations of Narrabeen profile PF4, 27 April 1976 |
 | [`Notebooks/`](Notebooks/) | Jupyter notebooks for the analysis |
 | [`Images/`](Images/) | Figures produced by the notebooks |
 
-### Field journal
+### Selected work
 
 | Entry | Stage |
 | --- | --- |
-| [Reading a beach profile](docs/profile.html) | Worked example |
+| [Reading a beach profile](docs/profile.html) | Complete case study |
 | [Mapping a patch of dry ground](docs/mapping.html) | Planned field study |
 | [Comparing two survey dates](docs/change.html) | Planned analysis |
 
@@ -62,7 +62,7 @@ Source: Turner et al. (2017), Narrabeen–Collaroy beach survey dataset, Dryad, 
 
 ## Website
 
-The site is plain HTML and CSS, with no build step. To preview it locally:
+The site is plain HTML and CSS, with no build step. The home page draws its beach cross-section from the PF4 data with a short script, and the type is Archivo from Google Fonts. To preview it locally:
 
 ```bash
 python -m http.server --directory docs 8000

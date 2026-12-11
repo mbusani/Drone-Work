@@ -3,114 +3,312 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Mark Busani | Coastal Fieldnotes</title>
-    <meta name="description" content="Coastal Fieldnotes, Mark Busani’s independent coastal mapping and analysis portfolio.">
-    <meta name="theme-color" content="#0c494d">
+    <title>Mark Busani | Drone survey and spatial analysis</title>
+    <meta name="description" content="Portfolio of Mark Busani, a Western Australian insights analyst and licensed remote pilot: drone mapping, photogrammetry and reproducible coastal analysis in Python.">
+    <meta name="theme-color" content="#0a4a66">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Coastal Fieldnotes">
-    <meta property="og:description" content="A field journal on drone mapping, beach profiles and how much confidence to place in a measurement.">
+    <meta property="og:title" content="Mark Busani | Drone survey and spatial analysis">
+    <meta property="og:description" content="Drone mapping, photogrammetry and reproducible coastal analysis, from flight plan to finding.">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
     <link rel="stylesheet" href="style.css">
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
 
-    <header class="mast">
-      <div class="wrap">
-        <a class="brand" href="./"><span class="mark" aria-hidden="true"></span>Coastal Fieldnotes</a>
-        <nav aria-label="Main">
-          <a href="#journal">Field journal</a>
-          <a href="#about">About</a>
-        </nav>
-      </div>
-    </header>
-
-    <main id="main" class="wrap">
-      <div class="hero">
-        <div>
-          <span class="eyebrow">Mark Busani · Field portfolio</span>
-          <h1>Measuring a changing coast</h1>
-          <p class="lead">An insights analyst’s field journal on drone mapping, beach profiles and how much confidence to place in a measurement.</p>
-          <a class="button" href="profile.html">Explore the beach profile</a>
+    <header class="band sea hero">
+      <div class="inner">
+        <div class="top">
+          <a class="brand" href="./"><span class="peg" aria-hidden="true"></span>Mark Busani</a>
+          <nav aria-label="Main">
+            <a href="#work">Work</a>
+            <a href="#capabilities">Capabilities</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+          </nav>
         </div>
 
-        <figure class="chart">
-          <span class="meta">NARRABEEN · PF4</span>
-          <strong>Across the beach</strong>
-          <svg viewBox="0 0 510 243" role="img" aria-label="Beach elevation declines from 9.52 metres AHD at zero metres chainage to 1.56 metres AHD at 40 metres">
-            <g fill="#d1e6df" font-size="16" font-family="Segoe UI,Arial">
-              <text x="3" y="18">Elevation (m AHD)</text>
-              <text x="4" y="51">10</text>
-              <text x="12" y="123">5</text>
-              <text x="12" y="194">0</text>
-              <text x="38" y="215">0</text>
-              <text x="139" y="215">10</text>
-              <text x="248" y="215">20</text>
-              <text x="356" y="215">30</text>
-              <text x="461" y="215">40</text>
-              <text x="177" y="239">Chainage (m)</text>
-            </g>
-            <g stroke="#5a7a7c" stroke-width="1">
-              <path d="M42 46H472M42 118H472M42 190H472"/>
-              <path stroke-dasharray="3 5" d="M42 46V190M149.5 46V190M257 46V190M364.5 46V190M472 46V190"/>
-            </g>
-            <path d="M42 52.91L149.5 87.47L257 105.33L364.5 134.13L472 167.54V190H42Z" fill="#517c65" opacity=".65"/>
-            <path d="M42 52.91L149.5 87.47L257 105.33L364.5 134.13L472 167.54" fill="none" stroke="#d0ed85" stroke-width="3"/>
-            <g fill="#d0ed85" stroke="#103a40" stroke-width="2">
-              <circle cx="42" cy="52.91" r="5"/>
-              <circle cx="149.5" cy="87.47" r="5"/>
-              <circle cx="257" cy="105.33" r="5"/>
-              <circle cx="364.5" cy="134.13" r="5"/>
-              <circle cx="472" cy="167.54" r="5"/>
-            </g>
-          </svg>
-          <figcaption>27 April 1976 · Five terrestrial survey observations from Turner et al. (2017). Lines connect measured points.</figcaption>
-        </figure>
+        <div class="intro-grid">
+          <div>
+            <h1>Drone survey and spatial analysis, from flight plan to finding</h1>
+            <p class="lead">I’m an insights analyst and licensed remote pilot in Western Australia. I plan and fly mapping surveys, process the imagery, and turn the measurements into analysis that someone else can check and reproduce.</p>
+            <div class="actions">
+              <a class="btn" href="#work">See the work</a>
+              <a class="btn ghost" href="https://github.com/mbusani/Drone-Work">Code on GitHub</a>
+            </div>
+          </div>
+          <dl class="facts">
+            <dt>Licence</dt><dd>CASA RePL, up to 7 kg</dd>
+            <dt>Radio</dt><dd>AROC</dd>
+            <dt>Aircraft</dt><dd>Mavic 4 Pro</dd>
+            <dt>Analysis</dt><dd>Python, Jupyter, matplotlib</dd>
+            <dt>Based in</dt><dd>Western Australia</dd>
+          </dl>
+        </div>
       </div>
 
-      <section class="section" id="journal">
-        <h2>Field journal</h2>
-        <p class="intro">Start with a published survey record, then follow the field and analysis projects as evidence becomes available.</p>
-        <div class="entries">
-          <article class="entry">
-            <span class="tag">Worked example</span>
-            <div>
-              <h3><a href="profile.html">Reading a beach profile</a></h3>
-              <p>Five published measurements show how elevation varies along a single Narrabeen transect.</p>
-            </div>
-          </article>
-          <article class="entry">
-            <span class="tag">Planned field study</span>
-            <div>
-              <h3><a href="mapping.html">Mapping a patch of dry ground</a></h3>
-              <p>A repeatable Mavic 4 Pro survey, from image selection to an orthomosaic and an accuracy note.</p>
-            </div>
-          </article>
-          <article class="entry">
-            <span class="tag">Planned analysis</span>
-            <div>
-              <h3><a href="change.html">Comparing two survey dates</a></h3>
-              <p>A Python analysis of where a beach profile gained or lost elevation between observations.</p>
-            </div>
-          </article>
+      <figure class="fig" id="xsec" role="img" aria-label="Cross-section of Narrabeen beach profile PF4 on 27 April 1976. Elevation falls from 9.52 metres AHD at 0 metres to 1.56 metres AHD at 40 metres, a drop of 7.96 metres. A drone is drawn above the profile."></figure>
+    </header>
+
+    <div class="figcap band" style="padding-block:12px">
+      <div class="inner">
+        <span>Narrabeen profile PF4, 27 April 1976. Five measured stations from Turner et al. (2017); the dashed line was not surveyed.</span>
+        <a href="profile.html" style="color:inherit;font-weight:700">Read the case study</a>
+      </div>
+    </div>
+
+    <main id="main">
+      <section class="band" id="work" aria-labelledby="work-h">
+        <div class="inner">
+          <div class="head">
+            <h2 id="work-h">Selected work</h2>
+            <p>Each project says who collected the data and how far the work has got, so you can see what has been done and what is planned.</p>
+          </div>
+
+          <div class="work">
+            <article class="job">
+              <svg viewBox="0 0 240 140" aria-hidden="true">
+                <rect width="240" height="140" fill="#0a4a66"/>
+                <path d="M0 112H240V140H0Z" fill="#0e6f8f"/>
+                <path d="M0 24L20 24L70 52L120 66L170 90L220 118L240 128V140H0Z" fill="#ecd29a"/>
+                <path d="M20 24L70 52L120 66L170 90L220 118" fill="none" stroke="#fff" stroke-width="2.5"/>
+                <g fill="#ff5a1f"><circle cx="20" cy="24" r="5"/><circle cx="70" cy="52" r="5"/><circle cx="120" cy="66" r="5"/><circle cx="170" cy="90" r="5"/><circle cx="220" cy="118" r="5"/></g>
+              </svg>
+              <div>
+                <h3><a href="profile.html">Reading a beach profile</a></h3>
+                <p>Five published survey observations from Narrabeen, NSW, show a 7.96 m fall over 40 m of beach, an average gradient of 19.9%. The page explains the measurement and what it can’t tell you, with a script and notebook anyone can rerun.</p>
+                <div class="links">
+                  <a href="profile.html">Case study</a>
+                  <a href="https://github.com/mbusani/Drone-Work/blob/main/Notebooks/01_inspect_survey_data.ipynb">Notebook</a>
+                  <a href="profile.py" download>Python script</a>
+                </div>
+              </div>
+              <p class="status"><b>Complete</b><span>Published survey data, Python standard library and matplotlib</span></p>
+            </article>
+
+            <article class="job">
+              <svg viewBox="0 0 240 140" aria-hidden="true">
+                <rect width="240" height="140" fill="#d9c08a"/>
+                <g fill="#ecd29a" stroke="#0a4a66" stroke-width="1.2" opacity=".95">
+                  <rect x="22" y="16" width="56" height="38"/><rect x="62" y="16" width="56" height="38"/><rect x="102" y="16" width="56" height="38"/><rect x="142" y="16" width="56" height="38"/>
+                  <rect x="22" y="48" width="56" height="38"/><rect x="62" y="48" width="56" height="38"/><rect x="102" y="48" width="56" height="38"/><rect x="142" y="48" width="56" height="38"/>
+                  <rect x="22" y="80" width="56" height="38"/><rect x="62" y="80" width="56" height="38"/><rect x="102" y="80" width="56" height="38"/><rect x="142" y="80" width="56" height="38"/>
+                </g>
+                <path d="M30 35H190V67H30V99H190" fill="none" stroke="#ff5a1f" stroke-width="3" stroke-linejoin="round"/>
+                <circle cx="190" cy="99" r="6" fill="#ff5a1f"/>
+              </svg>
+              <div>
+                <h3><a href="mapping.html">Mapping a patch of dry ground</a></h3>
+                <p>A repeatable Mavic 4 Pro survey of a small permitted site: flight plan and abort criteria, overlapping capture, an orthomosaic and surface model by structure from motion, and an honest note on accuracy.</p>
+                <div class="links"><a href="mapping.html">Project brief</a></div>
+              </div>
+              <p class="status"><b class="plan">Planned field study</b><span>Method written; fieldwork to come</span></p>
+            </article>
+
+            <article class="job">
+              <svg viewBox="0 0 240 140" aria-hidden="true">
+                <rect width="240" height="140" fill="#0a4a66"/>
+                <path d="M0 30L60 50L120 70L180 96L240 120" fill="none" stroke="#b4d0dc" stroke-width="2.5" stroke-dasharray="6 5"/>
+                <path d="M0 30L60 62L120 78L180 92L240 112" fill="none" stroke="#ff5a1f" stroke-width="3"/>
+                <g stroke="#ecd29a" stroke-width="5" stroke-linecap="round"><path d="M60 50V62"/><path d="M120 70V78"/><path d="M180 96V92"/></g>
+              </svg>
+              <div>
+                <h3><a href="change.html">Comparing two survey dates</a></h3>
+                <p>Where did one Narrabeen profile gain or lose elevation between two surveys? A rerunnable Python analysis at shared stations, with the datum checked, uncertainty stated and one alternative explanation tested.</p>
+                <div class="links"><a href="change.html">Project brief</a></div>
+              </div>
+              <p class="status"><b class="plan">Planned analysis</b><span>Method written; drawing above is a schematic</span></p>
+            </article>
+          </div>
         </div>
       </section>
 
-      <section class="section" id="about">
-        <h2>About Mark</h2>
-        <p class="intro">Mark is a Western Australian insights analyst and remote pilot with a 7 kg RePL and an AROC. His focus here is taking a coastal-monitoring question from survey design through to an analysis another person can reproduce.</p>
-        <p>Independent training portfolio. Each entry identifies the data collector and the stage of the work.</p>
+      <section class="band panel" id="capabilities" aria-labelledby="cap-h">
+        <div class="inner">
+          <div class="head">
+            <h2 id="cap-h">What I bring to a survey</h2>
+            <p>A pilot who can do the analysis, and an analyst who knows how the data was collected. That makes it clear what each measurement supports.</p>
+          </div>
+          <div class="cols">
+            <div>
+              <h3>Flight operations</h3>
+              <ul>
+                <li>Site assessment, footprint and abort criteria planned before flight</li>
+                <li>Operations under CASA drone safety rules with a 7 kg RePL</li>
+                <li>Radio procedures covered by an AROC</li>
+                <li>Capture plans with overlap checked on site</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Photogrammetry</h3>
+              <ul>
+                <li>Orthomosaics and digital surface models by structure from motion</li>
+                <li>Processing runs compared one decision at a time</li>
+                <li>Accuracy notes that say what the ground checks actually support</li>
+                <li>Coordinate system, date and capture source on every output</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Analysis and reporting</h3>
+              <ul>
+                <li>Reproducible Python notebooks and scripts</li>
+                <li>Charts headed by their finding, with units and datums</li>
+                <li>Uncertainty and limitations stated beside the numbers</li>
+                <li>Plain-language write-ups for people who weren’t on site</li>
+              </ul>
+            </div>
+          </div>
+          <div class="tools" aria-label="Tools">
+            <span>Python</span><span>Jupyter</span><span>matplotlib</span><span>CSV and open data</span><span>OpenDroneMap</span><span>Mavic 4 Pro</span><span>Git and GitHub</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="band" aria-labelledby="how-h">
+        <div class="inner">
+          <div class="head">
+            <h2 id="how-h">How a survey becomes a finding</h2>
+            <p>Every project follows the same route, and each stage leaves a record that someone else can check.</p>
+          </div>
+          <ol class="route">
+            <li><h3>Plan</h3><p>Permitted site, footprint, conditions, abort criteria and stable features to check against.</p></li>
+            <li><h3>Fly</h3><p>Overlapping capture, coverage inspected before leaving site, exclusions written down.</p></li>
+            <li><h3>Process</h3><p>Orthomosaic and surface model, with a processing log of every setting.</p></li>
+            <li><h3>Check</h3><p>Independent ground checks where available, and a clear statement of what they support.</p></li>
+            <li><h3>Report</h3><p>A finding with its units, its uncertainty and the code to reproduce it.</p></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="band panel" id="about" aria-labelledby="about-h">
+        <div class="inner about">
+          <div>
+            <h2 id="about-h">About me</h2>
+            <p style="margin-top:18px">I work as an insights analyst in Western Australia, and I hold a remote pilot licence. My focus is coastal monitoring: taking a question from survey design through to an analysis another person can reproduce.</p>
+            <p>This is an independent training portfolio. I start from published survey records and build up to my own fieldwork, and each entry says who collected the data and how far the work has got.</p>
+          </div>
+          <table class="creds">
+            <caption class="skip">Credentials</caption>
+            <tr><th scope="row">Remote pilot</th><td>CASA Remote Pilot Licence (RePL), multirotor up to 7 kg</td></tr>
+            <tr><th scope="row">Radio</th><td>Aeronautical Radio Operator Certificate (AROC)</td></tr>
+            <tr><th scope="row">Day job</th><td>Insights analyst</td></tr>
+            <tr><th scope="row">Location</th><td>Western Australia</td></tr>
+          </table>
+        </div>
       </section>
     </main>
 
-    <footer>
-      <div class="wrap">
+    <section class="band sea contact" id="contact" aria-labelledby="contact-h">
+      <div class="inner">
+        <div>
+          <h2 id="contact-h">Have a site to map or survey data to make sense of?</h2>
+          <p>I’m open to survey, mapping and analysis work in Western Australia. The code and data behind every project are on GitHub.</p>
+        </div>
+        <div class="actions">
+          <a class="btn" href="https://github.com/mbusani">Contact me on GitHub</a>
+          <a class="btn ghost" href="https://github.com/mbusani/Drone-Work">View the repository</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <div class="inner">
         <span>Mark Busani · Western Australia</span>
-        <nav aria-label="Footer">
-          <a href="#journal">Field journal</a>
-          <a href="https://github.com/mbusani/Drone-Work">Source on GitHub</a>
-        </nav>
+        <span>Survey data: Turner et al. (2017), <a href="https://doi.org/10.5061/dryad.28g01">doi:10.5061/dryad.28g01</a></span>
       </div>
     </footer>
+
+    <script>
+    {
+      const fig = document.getElementById("xsec");
+      const DATA = [[0, 9.52], [10, 7.12], [20, 5.88], [30, 3.88], [40, 1.56]];
+      const X0 = -6, X1 = 64, E0 = -3, E1 = 15;
+      const SLOPE = (DATA[4][1] - DATA[3][1]) / 10;
+      const elevAt = c => {
+        if (c <= 0) return DATA[0][1];
+        if (c >= 40) return DATA[4][1] + SLOPE * (c - 40);
+        const i = Math.floor(c / 10), t = (c - i * 10) / 10;
+        return DATA[i][1] + t * (DATA[i + 1][1] - DATA[i][1]);
+      };
+
+      const draw = () => {
+        const W = fig.clientWidth, H = fig.clientHeight;
+        if (!W || !H) return;
+        const narrow = W < 560;
+        const m = { l: Math.max(16, W * 0.05) + 34, r: Math.max(16, W * 0.05), t: 20, b: 36 };
+        const X = c => m.l + (c - X0) / (X1 - X0) * (W - m.l - m.r);
+        const Y = e => m.t + (E1 - e) / (E1 - E0) * (H - m.t - m.b);
+        const pt = (c, e) => `${X(c).toFixed(1)},${Y(e).toFixed(1)}`;
+
+        const seaY = Y(0);
+        const ground = [[-40, DATA[0][1]], ...DATA, [X1 + 30, elevAt(X1 + 30)]];
+        const sandPoly = ground.map(([c, e]) => pt(c, e)).join(" ") + ` ${W + 50},${H + 10} -50,${H + 10}`;
+        const measured = DATA.map(([c, e]) => pt(c, e)).join(" ");
+
+        const gy = [0, 5, 10].map(e => {
+          const onSand = e < DATA[0][1];
+          return `<line x1="${X(X0) - 30}" x2="${W}" y1="${Y(e)}" y2="${Y(e)}" stroke="#fff" stroke-opacity=".14"/>
+            <text x="${X(X0) - 8}" y="${Y(e) + 5}" text-anchor="end" fill="${onSand ? "#5a4520" : "#b4d0dc"}" stroke="${onSand ? "#ecd29a" : "#0a4a66"}">${e} m</text>`;
+        }).join("");
+
+        const xt = DATA.filter((d, i) => !narrow || i % 2 === 0).map(([c]) =>
+          `<text x="${X(c)}" y="${H - 12}" text-anchor="middle" fill="#5a4520" stroke="#ecd29a">${c === 0 ? "0 m" : c}</text>`).join("");
+
+        const pegs = DATA.map(([c, e], i) => {
+          const x = X(c), y = Y(e);
+          const show = !narrow || i % 2 === 0;
+          return `<line x1="${x}" x2="${x}" y1="${y}" y2="${y - 30}" stroke="#fff" stroke-width="2.5"/>
+            <path d="M${x + 1} ${y - 30}l13 6l-13 6z" fill="#ff5a1f"/>
+            <circle cx="${x}" cy="${y}" r="5" fill="#ff5a1f" stroke="#0a4a66" stroke-width="2"/>
+            ${show ? `<text x="${x}" y="${y - 38}" text-anchor="middle" fill="#fff" stroke="#0a4a66">${e.toFixed(2)}</text>` : ""}`;
+        }).join("");
+
+        // Drone over the 20 m station, with its camera footprint on the ground
+        const dc = 20, dx = X(dc), dy = Math.max(m.t + 26, Y(E1 - 1.6));
+        const f0 = 6, f1 = 34;
+        const foot = `<path d="M${dx} ${dy + 8}L${X(f1)} ${Y(elevAt(f1))}L${X(f0)} ${Y(elevAt(f0))}Z" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".35" stroke-dasharray="4 5"/>`;
+        const rotor = (ox, oy) => `<ellipse cx="${dx + ox}" cy="${dy + oy}" rx="15" ry="3" fill="#fff" fill-opacity=".55"/>`;
+        const drone = `<g>
+            <path d="M${dx - 26} ${dy - 4}H${dx + 26}" stroke="#eaf4f8" stroke-width="4" stroke-linecap="round"/>
+            ${rotor(-26, -9)}${rotor(26, -9)}
+            <path d="M${dx - 26} ${dy - 9}v5M${dx + 26} ${dy - 9}v5" stroke="#eaf4f8" stroke-width="3"/>
+            <rect x="${dx - 14}" y="${dy - 8}" width="28" height="13" rx="5" fill="#eaf4f8"/>
+            <rect x="${dx - 5}" y="${dy + 4}" width="10" height="7" rx="2" fill="#1d2c33"/>
+          </g>`;
+
+        const noteX = W - m.r, noteY = Math.max(m.t + 18, Y(E1 - 1));
+        const note = narrow
+          ? `<text x="${noteX}" y="${noteY}" text-anchor="end" fill="#fff" stroke="#0a4a66">−7.96 m over 40 m</text>`
+          : `<text x="${noteX}" y="${noteY}" text-anchor="end" fill="#fff" stroke="#0a4a66" style="font-size:18px;font-weight:800">−7.96 m over 40 m</text>
+             <text x="${noteX}" y="${noteY + 22}" text-anchor="end" fill="#b4d0dc" stroke="#0a4a66">average gradient 19.9%</text>`;
+
+        const seaLabel = `<text x="${W - m.r}" y="${seaY - 8}" text-anchor="end" fill="#eaf4f8" stroke="#0e6f8f">0 m AHD</text>`;
+
+        fig.innerHTML = `<svg viewBox="0 0 ${W} ${H}" aria-hidden="true">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a4a66"/><stop offset="1" stop-color="#11607f"/></linearGradient>
+            <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1584a8"/><stop offset="1" stop-color="#0b5874"/></linearGradient>
+            <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0d9a6"/><stop offset="1" stop-color="#d9b977"/></linearGradient>
+          </defs>
+          <rect width="${W}" height="${H}" fill="url(#sky)"/>
+          <rect y="${seaY}" width="${W}" height="${H - seaY}" fill="url(#sea)"/>
+          <path d="M0 ${seaY}H${W}" stroke="#bfe6f3" stroke-width="2"/>
+          ${foot}
+          <polygon points="${sandPoly}" fill="url(#sand)"/>
+          ${gy}
+          <polyline points="${pt(-40, DATA[0][1])} ${pt(0, DATA[0][1])}" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="6 6" stroke-opacity=".8"/>
+          <polyline points="${pt(40, DATA[4][1])} ${pt(X1 + 30, elevAt(X1 + 30))}" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="6 6" stroke-opacity=".8"/>
+          <polyline points="${measured}" fill="none" stroke="#fff" stroke-width="3.5" stroke-linejoin="round"/>
+          ${seaLabel}${xt}${pegs}${drone}${note}
+        </svg>`;
+      };
+
+      const ro = new ResizeObserver(draw);
+      ro.observe(fig);
+      document.fonts?.ready.then(draw);
+    }
+    </script>
   </body>
 </html>
